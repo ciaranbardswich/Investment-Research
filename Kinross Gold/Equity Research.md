@@ -12,6 +12,12 @@
 
 ### 1.1 Company Overview
 
+Kinross Gold Corporation (TSX: K, NYSE: KGC) is a senior gold mining company engaged in the exploration, development and operation of mining assets.
+
+The company has producing assets across the United States, Brazil, Mauritania and Chile, alongside development projects including Great Bear in Ontario, Canada, and Lobo-Marte in Chile.
+
+In 2025, Kinross produced approximately 2.01 million attributable gold-equivalent ounces. Management expects production of 1.84–1.86 million ounces in both 2026 and 2027, followed by a recovery to approximately 2.0 million ounces (+/- 5%) in 2028. [1]
+
 ### 1.2 Business Model
 
 ### 1.3 Geographic Exposure
@@ -37,3 +43,5 @@
 ## 10. Investment Thesis and Recommendation
 
 ## References
+
+[1] Kinross Gold Corporation. (December 2026). Investor Presentation, pp. 6, 71. Available at https://s204.q4cdn.com/896213035/files/doc_presentations/2026/Dec/01/Kinross-Gold-Corporation-Investor-Presentation-Dec-2026.pdf.
